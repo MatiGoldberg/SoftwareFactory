@@ -160,3 +160,17 @@ Not planned for this guide: general factory essays (Shapiro, Yegge, Osmani, Work
 - SRE Agent incident platforms: https://learn.microsoft.com/azure/sre-agent/incident-platforms
 - SRE Agent Azure DevOps connector: https://learn.microsoft.com/azure/sre-agent/azure-devops-connector
 - Dependabot for Azure DevOps (community): https://github.com/mburumaxwell/dependabot-azure-devops
+
+---
+
+## 6. Decisions from Mati (2026-12-07) and what changed
+
+1. Code is in **Azure Repos**. The cloud Copilot coding agent can't be assigned work directly. Two production paths do run agents inside Azure Pipelines on Azure Repos: **GHAzDO Agentic Autofix** (public preview, Nov 2026; runs the Copilot coding agent in a pipeline job under a dedicated Copilot identity, opens a PR, reads `.github/skills`) and headless CLIs (Agency, Copilot CLI).
+2. **Dependency patching first**, accessibility second.
+3. The review agent is **Agency** (the 1ES agent platform; Agency Review succeeds PR Assistant). Domain reviewers are `.agent.md` files registered in `agency.toml`, with rules as skills and triggers in `.azuredevops/policies/agency-triggers.yml`. Blocking findings are posted as Active threads, so the "comment resolution" branch policy turns them into a gate.
+4. SRE Agent already runs on new IcM incidents, enriches the card and adds a tag. Step 1 adds a factory-regression custom agent and a repair loop.
+5. Deploys use **Ev2**: a pre-production stamp, then production stamps. There are no rings. Gradual exposure comes from **ECS** flights. ECS can't flight a library version, so Step 1 proposes **stamp waves** in the Ev2 rollout, plus health gates.
+
+Other findings: the "Dependabot for Azure DevOps" extension (paklo) is archived and unmaintained, so use **Renovate** for routine version bumps.
+
+Draft written: `sections/2-step1-dependency-patching.md` (Part 2, about 4,100 words). Deep notes: `sources/01-step1-deep-notes.md`.
