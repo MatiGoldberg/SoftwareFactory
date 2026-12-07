@@ -9,8 +9,9 @@ retrieved: "2026-12-07"
 retrieval_method: "WebFetch structured extract of the reading-edition page (tool will not return verbatim text)"
 completeness: "extract"
 priority: "P2"
-notes: "Verbatim machine transcript available at transcript_url; download it into raw/inbox/ to upgrade to full."
 transcript_url: "https://ai.engineer/api/code/reading-download/transcripts/lydia-hallie.md"
+full_transcript: "AIE-CC-BEST-PRACTICES-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=vlfCjWuv4es); timestamps there differ from the livestream timestamps used here."
 ---
 **Video:** https://www.youtube.com/watch?v=vlfCjWuv4es (official replacement recording after AV problems, 0:00 to 0:17:31). Speaker: Lydia Hallie, Member of Technical Staff, Anthropic. Main stage, Nov 11, 2026.
 

@@ -11,6 +11,8 @@ completeness: "extract"
 priority: "P2"
 notes: "Not in the approved list; found while searching the ai.engineer library. Verbatim transcript JSON at transcript_url."
 transcript_url: "https://ai.engineer/api/data/transcript?slug=youtube-57277d978a7148abbd0c&format=json"
+full_transcript: "AIE-NOT-A-FACTORY-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=HvboD89DyQ8); timestamps there differ from the livestream timestamps used here."
 ---
 Not in the approved list; found while searching the library. Complements WorkOS "Project Horizon" blog (in the awesome-software-factories list).
 

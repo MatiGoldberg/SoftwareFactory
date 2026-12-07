@@ -9,8 +9,9 @@ retrieved: "2026-12-07"
 retrieval_method: "WebFetch structured extract of the reading-edition page (tool will not return verbatim text)"
 completeness: "extract"
 priority: "P2"
-notes: "Verbatim machine transcript available at transcript_url; download it into raw/inbox/ to upgrade to full."
 transcript_url: "https://ai.engineer/api/code/reading-download/transcripts/steve-yegge.md"
+full_transcript: "AIE-TRASH-MOUNTAIN-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=SRhXgeNluIk); timestamps there differ from the livestream timestamps used here."
 ---
 **Video:** https://www.youtube.com/watch?v=ZZ19zhYnDKY&t=29183s, Day 1, 8:06:23 to 8:27:42. Speaker: Steve Yegge (independent; creator of Beads and Gas Town). Main stage, Nov 11, 2026.
 

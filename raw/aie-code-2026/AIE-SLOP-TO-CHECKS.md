@@ -9,8 +9,9 @@ retrieved: "2026-12-07"
 retrieval_method: "WebFetch structured extract of the reading-edition page (tool will not return verbatim text)"
 completeness: "extract"
 priority: "P2"
-notes: "Verbatim machine transcript available at transcript_url; download it into raw/inbox/ to upgrade to full."
 transcript_url: "https://ai.engineer/api/code/reading-download/transcripts/lauren-tan.md"
+full_transcript: "AIE-SLOP-TO-CHECKS-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=O_zcc6Xl12g); timestamps there differ from the livestream timestamps used here."
 ---
 **Video:** https://www.youtube.com/watch?v=ZZ19zhYnDKY, Day 1, 1:01:02 to 1:18:38 (trust pyramid at 1:03:55). Speaker: Lauren Tan, Principal Engineer, SpaceXSI. Main stage, Nov 11, 2026.
 

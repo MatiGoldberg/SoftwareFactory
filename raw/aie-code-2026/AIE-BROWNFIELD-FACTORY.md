@@ -9,8 +9,9 @@ retrieved: "2026-12-07"
 retrieval_method: "WebFetch structured extract of the reading-edition page (tool will not return verbatim text)"
 completeness: "extract"
 priority: "P1"
-notes: "Verbatim machine transcript available at transcript_url; download it into raw/inbox/ to upgrade to full."
 transcript_url: "https://ai.engineer/api/code/reading-download/transcripts/justin-mccarthy.md"
+full_transcript: "AIE-BROWNFIELD-FACTORY-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=1S4hx3wgvBE); timestamps there differ from the livestream timestamps used here."
 ---
 **Video:** https://www.youtube.com/watch?v=y9JtCCZP2MQ, Day 2 livestream, 6:34:30 (t=23670s) to 6:52:04. Speaker: Justin McCarthy, founder and CEO of Diffusion. Main stage, Nov 12, 2026.
 

@@ -11,6 +11,8 @@ completeness: "extract"
 priority: "P2"
 notes: "Not in the approved list; found while searching the ai.engineer library. Verbatim transcript JSON at transcript_url."
 transcript_url: "https://ai.engineer/api/data/transcript?slug=harness-engineering-is-not-enough-why-software-factories-fail&format=json"
+full_transcript: "AIE-WHY-FACTORIES-FAIL-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=Ib5GBkD555M); timestamps there differ from the livestream timestamps used here."
 ---
 Not in the approved list; found while searching the library.
 

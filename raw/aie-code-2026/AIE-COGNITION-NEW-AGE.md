@@ -9,8 +9,9 @@ retrieved: "2026-12-07"
 retrieval_method: "WebFetch structured extract of the reading-edition page (tool will not return verbatim text)"
 completeness: "extract"
 priority: "P3"
-notes: "Verbatim machine transcript available at transcript_url; download it into raw/inbox/ to upgrade to full."
 transcript_url: "https://ai.engineer/api/code/reading-download/transcripts/walden-yan.md"
+full_transcript: "AIE-COGNITION-NEW-AGE-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=U92J5mCDLMc); timestamps there differ from the livestream timestamps used here."
 ---
 **Video:** https://www.youtube.com/watch?v=y9JtCCZP2MQ&t=9210s, Day 2, 2:33:30 to 2:47:07. Speaker: Walden Yan, Chief Product Officer, Cognition. Main stage, Nov 12, 2026.
 

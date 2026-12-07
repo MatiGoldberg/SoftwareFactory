@@ -9,8 +9,9 @@ retrieved: "2026-12-07"
 retrieval_method: "WebFetch structured extract of the reading-edition page (tool will not return verbatim text)"
 completeness: "extract"
 priority: "P1"
-notes: "Verbatim machine transcript available at transcript_url; download it into raw/inbox/ to upgrade to full."
 transcript_url: "https://ai.engineer/api/code/reading-download/transcripts/zach-lloyd.md"
+full_transcript: "AIE-FACTORY-ENGINEERING-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=nKjPBAw_N_0); timestamps there differ from the livestream timestamps used here."
 ---
 **Video:** https://www.youtube.com/watch?v=y9JtCCZP2MQ, Day 2, 1:01:22 to 1:19:24 (t=3682s). Speaker: Zach Lloyd, Founder & CEO, Warp. Main stage, Nov 12, 2026.
 

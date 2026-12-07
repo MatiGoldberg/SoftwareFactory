@@ -11,6 +11,8 @@ completeness: "extract"
 priority: "P2"
 notes: "Upgrades an abstract-only entry in sources/14. Verbatim transcript JSON at transcript_url."
 transcript_url: "https://ai.engineer/api/data/transcript?slug=youtube-9ba06075c7046d62c104&format=json"
+full_transcript: "AIE-TIZKOVA-FACTORY-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=vGCJ7diEtrw); timestamps there differ from the livestream timestamps used here."
 ---
 Library title differs from the World's Fair schedule title ("Rise of the Software Factory").
 
