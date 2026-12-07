@@ -9,7 +9,8 @@ The assembled document lives as a Claude Doc; this repo holds its sources, secti
 | Path | What it holds |
 |---|---|
 | `SOURCES.md` | Index of every source read, with IDs and evidence grades (A/B/C). |
-| `sources/` | One structured note per source cluster (summary, mechanisms, numbers, quotes, PDLC stages). |
+| `sources/` | One structured note per source cluster (summary, mechanisms, numbers, quotes, PDLC stages). `sources/NEW-CANDIDATES.md` is the approved list of new sources for the December 2026 refresh. |
+| `raw/` | Raw source material collected for the refresh, before analysis: full texts or structured extracts with YAML front matter, grouped by origin (`aie-code-2026/`, `aie-worldsfair-2026/`, `cole-medin/`, `posts/`). `raw/INDEX.md` lists every file; `raw/inbox/` is where transcripts get dropped. |
 | `document/00-skeleton.md` | The approved outline: every part and section, its brief, sources and planned diagrams. |
 | `document/01-conventions.md` | Writing and QC rules, including review feedback folded in. |
 | `document/sections/` | Section drafts: `0` front matter, `I` lessons, `II.1`–`II.12` PDLC stages, `III` trust model, `IV` enterprise complexity, `V.1`–`V.2` service catalog and reference architecture, `VI`, `VII`, and appendices `A` (glossary), `C` (gaps), `D`/`D1` (implementation kit, PRD template), `E` (requirements). |
