@@ -6,6 +6,8 @@ Name each file by its ID, e.g. `CM-SW-FACTORY.md`. Plain text or Markdown is fin
 
 ## 1. Videos that need Gemini (no transcript reachable from here)
 
+Status 2026-12-07: Mati's Gemini run filed CM-SW-FACTORY, CM-FACTORY-BREAKDOWN (actual upload date 2026-08-14), CM-HOOKS and the channel listing (`cole-medin/VIDEO-INDEX.md`). Still open: AN-PRAGMATIC-LESSE and CM-DARK-FACTORY-LIVE.
+
 | ID | Title | URL | Priority |
 |---|---|---|---|
 | CM-SW-FACTORY | AI Software Factories Are the Next Big Thing (And I'm Building You One), Cole Medin, 2026-09-03 | https://www.youtube.com/watch?v=DcLj_SO8JNk | P1 |

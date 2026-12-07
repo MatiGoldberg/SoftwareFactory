@@ -9,8 +9,9 @@ retrieved: "2026-12-07"
 retrieval_method: "WebFetch structured extract of the reading-edition page (tool will not return verbatim text)"
 completeness: "extract"
 priority: "P1"
-notes: "Verbatim machine transcript available at transcript_url; download it into raw/inbox/ to upgrade to full."
 transcript_url: "https://ai.engineer/api/code/reading-download/transcripts/dexter-horthy.md"
+full_transcript: "AIE-PRESSURE-BOTH-WAYS-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=-NFMsM2y0Vk); timestamps there differ from the livestream timestamps used here."
 ---
 **Video:** https://www.youtube.com/watch?v=y9JtCCZP2MQ&t=29748s, Day 2, 8:15:48 to 8:36:03. Speaker: Dexter Horthy, Member of Technical Staff, Factory (previously CEO/co-founder of HumanLayer). Main stage, Nov 12, 2026.
 

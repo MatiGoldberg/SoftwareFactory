@@ -9,8 +9,9 @@ retrieved: "2026-12-07"
 retrieval_method: "WebFetch structured extract of the reading-edition page (tool will not return verbatim text)"
 completeness: "extract"
 priority: "P3"
-notes: "Verbatim machine transcript available at transcript_url; download it into raw/inbox/ to upgrade to full."
 transcript_url: "https://ai.engineer/api/code/reading-download/transcripts/quinn-slack.md"
+full_transcript: "AIE-COMPANY-AROUND-AGENT-TRANSCRIPT.md"
+full_transcript_note: "Gemini transcript of the standalone YouTube upload (https://www.youtube.com/watch?v=Xyb1Bn_L2U4); timestamps there differ from the livestream timestamps used here."
 ---
 **Video:** https://www.youtube.com/watch?v=y9JtCCZP2MQ, Day 2, from 7:55:24. Speaker: Quinn Slack, CEO of Amp (spun out of Sourcegraph). Main stage, Nov 12, 2026.
 
